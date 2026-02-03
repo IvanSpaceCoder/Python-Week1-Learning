@@ -1,0 +1,29 @@
+import math
+print("The options are: 5.972e24 and 6371e3, 1.8982e27 and 69911e3, 6.4171e23 and 3389.5e3, 4.8675e24 and 6051.8e3, 3.3011e23 and 2439.7e3, 5.6834e26 and 58232e3, 9.9e24 and 7000e3")
+pregunta2 = input("Select one of the mass and ratio answers and i will make an aproximmate escape velocity ").capitalize()
+print("The options are: 5.972e24 and 6371e3, 1.8982e27 and 69911e3, 6.4171e23 and 3389.5e3, 4.8675e24 and 6051.8e3, 3.3011e23 and 2439.7e3, 5.6834e26 and 58232e3, 9.9e24 and 7000e3")
+Ratio_and_Mass = {"5.972e24 and 6371e3","1.8982e27 and 69911e3","6.4171e23 and 3389.5e3","4.8675e24 and 6051.8e3","3.3011e23 and 2439.7e3","5.6834e26 and 58232e3","9.9e24 and 7000e3"}
+if pregunta2 == "9.9e24 and 7000e3":
+    escape_velocity = math.sqrt((2*6.67430e-11*9.9e24)/7000e3)
+    print(f"The escape velocity is approximately {escape_velocity/1000} km/s")
+elif pregunta2 == "5.972e24 and 6371e3":
+        escape_velocity = math.sqrt((2*6.67430e-11*5.972e24)/6371e3)
+        print(f"The escape velocity is approximately {escape_velocity/1000} km/s")
+elif pregunta2 == "1.8982e27 and 69911e3":
+        escape_velocity = math.sqrt((2*6.67430e-11*1.8982e27)/69911e3)
+        print(f"The escape velocity is approximately {escape_velocity/1000} km/s")
+elif pregunta2 == "6.4171e23 and 3389.5e3":
+        escape_velocity = math.sqrt((2*6.67430e-11*6.4171e23)/3389.5e3)
+        print(f"The escape velocity is approximately {escape_velocity/1000} km/s")
+elif pregunta2 == "4.8675e24 and 6051.8e3":
+        escape_velocity = math.sqrt((2*6.67430e-11*4.8675e24)/6051.8e3)
+        print(f"The escape velocity is approximately {escape_velocity/1000} km/s")
+elif pregunta2 == "3.3011e23 and 2439.7e3":
+        escape_velocity = math.sqrt((2*6.67430e-11*3.3011e23)/2439.7e3)
+        print(f"The escape velocity is approximately {escape_velocity/1000} km/s")
+elif pregunta2 == "5.6834e26 and 58232e3":
+        escape_velocity = math.sqrt((2*6.67430e-11*5.6834e26)/58232e3)
+        print(f"The escape velocity is approximately {escape_velocity/1000} km/s")
+elif pregunta2 not in Ratio_and_Mass:
+    print("The option is not recognized. Please choose one of the provided options.")
+    print("Thanks for using the escape velocity calculator!")

@@ -1,0 +1,45 @@
+import math
+
+pregunta = input("Que planeta deseas analizar datos? ").capitalize()  # Asegura mayúscula inicial
+
+planetas = {"Tierra","Jupiter","Marte","Venus","Mercurio","Saturno"}
+
+if pregunta in planetas:
+    if pregunta == "Tierra":
+        masa = 5.972e24
+        radio = 6371e3
+        tipo = "roca"
+        temperatura_promedio = 15
+    elif pregunta == "Jupiter":
+        masa = 1.8982e27
+        radio = 69911e3
+        tipo = "gas"
+        temperatura_promedio = -110
+    elif pregunta == "Marte":
+        masa = 6.4171e23
+        radio = 3389.5e3
+        tipo = "roca"
+        temperatura_promedio = -60
+    elif pregunta == "Venus":
+        masa = 4.8675e24
+        radio = 6051.8e3
+        tipo = "roca"
+        temperatura_promedio = 462
+    elif pregunta == "Mercurio":
+        masa = 3.3011e23
+        radio = 2439.7e3
+        tipo = "roca"
+        temperatura_promedio = 167
+    elif pregunta == "Saturno":
+        masa = 5.6834e26
+        radio = 58232e3
+        tipo = "gas"
+        temperatura_promedio = -140
+
+    print(f"\nPlaneta: {pregunta}")
+    print(f" Masa: {masa} kg")
+    print(f" Radio: {radio} km")
+    print(f" Tipo: {tipo}")
+    print(f" Temperatura promedio: {temperatura_promedio} °C\n")
+else:
+    print("Planeta no reconocido. Por favor, elige entre Tierra, Jupiter, Marte, Venus, Mercurio o Saturno.")
